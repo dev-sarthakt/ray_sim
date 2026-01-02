@@ -72,3 +72,7 @@ sudo dnf install SDL3-devel -y
 g++ ray_tracing.cpp -o rt.out $(pkg-config --cflags --libs sdl3)
 ./rt.out
 ```
+
+## Runtime
+
+<img width="640" height="512" alt="Screenshot from 2026-01-02 21-02-26" src="https://github.com/user-attachments/assets/f64988ac-322c-416b-b0a8-ed2d0b6f2e91" />
