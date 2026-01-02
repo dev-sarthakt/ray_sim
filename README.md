@@ -51,7 +51,7 @@ Sun
 
 Planet
 
-### Note: SDL surfaces are not thread-safe. This project works because tasks are synchronized immediately with .get(), but this is experimental and educational, not production-safe.
+Note: SDL surfaces are not thread-safe. This project works because tasks are synchronized immediately with .get(), but this is experimental and educational, not production-safe.
 
 
 ## Why This Project Exists
@@ -68,6 +68,7 @@ Do whatever you want with it ;)
 
 ### Fedora
 ```bash
+sudo dnf install SDL3-devel -y
 g++ ray_tracing.cpp -o rt.out $(pkg-config --cflags --libs sdl3)
 ./rt.out
 ```
